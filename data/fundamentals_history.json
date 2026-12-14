@@ -260,5 +260,19 @@
       "rs_3m": 600.7
     },
     "as_of": "2026-12-09"
+  },
+  "SN": {
+    "fields": {
+      "roe": 0.30341998,
+      "revenue_growth": 0.212,
+      "earnings_growth": 0.797,
+      "debt_to_equity": 28.877,
+      "gross_margin": 0.50558996,
+      "free_cash_flow": 303364384.0,
+      "peg_ratio": null,
+      "institutional_ownership": 0.69539,
+      "rs_3m": 647.8
+    },
+    "as_of": "2026-12-14"
   }
 }
